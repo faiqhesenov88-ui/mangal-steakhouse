@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangal Steakhouse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Mangal Steakhouse</h2>
+  <ul>
+    <li><a href="#menu">Menyu</a></li>
+    <li><a href="#rezerv">Rezervasiya</a></li>
+    <li><a href="#contact">Əlaqə</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Premium Steak Təcrübəsi</h1>
+  <p>Ən dadlı steaklər burada</p>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <h2>Menyu</h2>
+
+  <div class="menu-grid">
+    <div class="card">
+      <img src="tomahawk.jpg">
+      <h3>Tomahawk Steak</h3>
+      <p>Premium ət</p>
+      <span>75 AZN</span>
+    </div>
+
+    <div class="card">
+      <img src="tbone.jpg">
+      <h3>T-Bone Steak</h3>
+      <p>Şirəli steak</p>
+      <span>55 AZN</span>
+    </div>
+
+    <div class="card">
+      <img src="burger.jpg">
+      <h3>Mangal Burger</h3>
+      <p>Ev burgeri</p>
+      <span>22 AZN</span>
+    </div>
+  </div>
+</section>
+
+<!-- REZERV -->
+<section id="rezerv">
+  <h2>Rezervasiya et</h2>
+
+  <form id="form">
+    <input type="text" placeholder="Adınız" required>
+    <input type="tel" placeholder="Telefon" required>
+    <input type="date" required>
+    <button>Göndər</button>
+  </form>
+
+  <p id="msg"></p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Əlaqə</h2>
+
+  <p>📍 Bakı, Masazır</p>
+  <p>📞 +994 50 123 45 67</p>
+  <p>📧 info@mangal.az</p>
+
+  <p id="contact-msg"></p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
